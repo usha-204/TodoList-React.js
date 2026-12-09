@@ -1,0 +1,57 @@
+
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.stat-card {
+  padding: 22px;
+  border-radius: 14px;
+  background: white;
+  border: 1px solid #e2e8f0;
+}
+
+.stat-card span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  margin: 10px 0 0;
+  color: #172554;
+}
+
+.completed-card {
+  border-left: 4px solid #16a34a;
+}
+
+.pending-card {
+  border-left: 4px solid #f59e0b;
+}
+
+.total-card {
+  border-left: 4px solid #6366f1;
+}
+
+@media (max-width: 550px) {
+  .stats-container {
+    gap: 8px;
+  }
+
+  .stat-card {
+    padding: 13px 9px;
+  }
+
+  .stat-card h2 {
+    font-size: 23px;
+  }
+
+  .stat-card span {
+    font-size: 11px;
+  }
+}
